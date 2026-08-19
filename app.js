@@ -1,5 +1,5 @@
 // PASTE YOUR GOOGLE APPS SCRIPT WEB APP URL HERE
-const API_URL = "https://script.google.com/macros/s/AKfycbxSQaPQVD0lhiZgB7q7TZy9JFKPXNdI55bHZxZMXvoWkgl6S4O2qhdDBb7o2WwfkTNm5w/exec"; 
+const API_URL = "https://script.google.com/macros/s/AKfycbwGkO0fW4KBn3hGI7sPljEt89oAY3EUI5TJBmcsqrJ4kZ2GpwTGHFZEjAkUolYUuD7mIg/exec"; 
 
 let currentUser = "";
 let currentPassword = "";
